@@ -92,6 +92,12 @@ export const businessConfig = {
     }
   ],
 
+  // Social Media
+  social: {
+    instagram: "",
+    facebook: "https://www.facebook.com/trattoriaasmara/",
+  },
+
   // Hours
   hours: [
     "Lun – Ven: 9:00 – 19:00",
