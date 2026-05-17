@@ -1,6 +1,7 @@
 export const businessConfig = {
   // Identity
   name: "Nuova Trattoria Asmara",
+  category: "restaurant",
   tagline: "Il vero sapore di Alessandria, servito con passione.",
   city: "Alessandria",
 
@@ -8,6 +9,7 @@ export const businessConfig = {
   address: "Piazza Giacomo Matteotti, 35, 15121 Alessandria AL",
   phone: "+39 329 639 8044",
   email: "",
+  bookingUrl: "",
 
   // Online presence
   googleMapsUrl: "https://maps.google.com/?q=Piazza%20Giacomo%20Matteotti%2C%2035%2C%2015121%20Alessandria%20AL",
